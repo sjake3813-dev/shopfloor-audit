@@ -1,17 +1,17 @@
 Hi, I'm Jacob. This is ShopFloor Audit, built solo this weekend for K-Dub Hacks, as a case study for CODITECT.
 
-Avonbrook Precision Works is a forty-five person shop in Stratford, Ontario. It wants ISO nine thousand one, but it can't afford months of consultant time. Everything an auditor will ask for is already in a messy folder of two hundred files, some of them in French.
+Avonbrook Precision Works is a forty-five person shop in Stratford, Ontario, working toward ISO nine thousand one. In March twenty twenty-five, a consultant said they were thirty-five percent ready, and could finish in twelve to fifteen months. Twenty months later, they're at thirty-six. Everything an auditor will ask for is already in a messy folder of two hundred files.
 
-ShopFloor Audit reads that folder on Avonbrook's own server. Private files are withheld before any AI sees them. Rules check every date. The AI reads the evidence clause by clause, every quote it returns is checked against the source, and the quality coordinator makes the final call.
+ShopFloor Audit reads that folder on Avonbrook's own server, all two hundred files in about six minutes. Private files are withheld before any AI sees them. Rules check every date, every quote the AI returns is checked against the source, and a person makes the final call.
 
-This is today's view. Avonbrook is thirty-six percent ready, ninety-three days from its Stage one audit. These red tags come from rules, not AI. Overdue gauges. A lapsed welding ticket.
+This is today's view, and it starts with money. Five hundred and seventeen thousand dollars a year of Harrowgate work is on conditional approval, because a corrective action is more than a hundred days overdue. The Stage one audit is about three months away, with a hundred and eleven days of work left. And along the way, it found an invoice that may have been paid twice.
 
-Contradictions. The website says every gauge is calibrated. The register says eight are overdue, and the CMM has never been calibrated at all.
+The review queue puts the most urgent findings first, and the most money first. Each one shows which customer it touches. The proof is one click away.
 
-Now the audit rehearsal. The auditor asks about management review. I answer the way staff would: we held it in June. The AI checks the records. The meeting happened, but there are no minutes. That's a major finding, with the proof attached. And here are the draft minutes, written from Avonbrook's own records, ready to download as a Word file.
+Contradictions. The website says every gauge is calibrated. The register says seven are overdue, and the CMM has never been calibrated at all.
 
-The coach does the honest math. A hundred and eleven days of work, ninety-three days left, and the quality coordinator carries more than half of it. Each person gets their next three tasks, quickest wins first.
+Now the audit rehearsal. The auditor asks about management review. I answer the way staff would: we held it in June. The AI checks the records. The meeting happened, but there are no minutes. That's a major finding, with the proof attached. And here are draft minutes, written from Avonbrook's own records, ready to download as a Word file.
 
-And it doesn't stop at nine thousand one. Most of this evidence carries over to ISO fourteen thousand one, forty-five thousand one, and the automotive and aerospace standards.
+The coach does the honest math. A hundred and eleven days of work, about ninety days left, and the quality coordinator carries more than half of it. Each person gets their next tasks, quickest wins first.
 
-Audit-ready, faster. Every finding cited, every decision signed by a person. Thank you.
+Audit-ready, faster, with the money in plain sight. Every finding cited, every decision signed by a person. Thank you.

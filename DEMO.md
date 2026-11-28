@@ -14,12 +14,14 @@ The voiceover is `VOICEOVER.txt` (one paragraph per screen). Cards show only the
 | 1 | "Hi, I'm Jacob…" | Slide 1 (cover) |
 | 2 | "Avonbrook Precision Works is…" | Slide 3 (the messy data room), or scroll the **Evidence room** |
 | 3 | "ShopFloor Audit reads that folder…" | Slide 4 (how it works), or **Data control** with the withheld HR file |
-| 4 | "This is today's view…" | **Today**: the dial, then the red tags |
-| 5 | "Contradictions…" | **Contradictions** → "Found by the AI": the 3rd card, "Website claims all gauges calibrated…" → **▸ Details** → click its calibration-register chip |
-| 6 | "Now the audit rehearsal…" | **Readiness** → click 9.3 → **Rehearse this clause with the auditor** → the major finding → close the drawer → **Draft management review minutes template** (under "Do next") → **Download as Word** |
-| 7 | "The coach does the honest math…" | **Coach**: the 111 / 93 / 4.6 panel, then Teresa's "Start here" list |
-| 8 | "And it doesn't stop at nine thousand one…" | **Beyond ISO 9001** |
+| 4 | "This is today's view…" | **Today**: the red **C$517k** figure (click it: the Harrowgate audit report opens on "Conditional approval"), the days-overdue figure, then the **Time and money** row, ending on the **C$3,512–4,014 possibly paid twice** tile |
+| 5 | "The review queue…" | **Review queue**: the first card, "CAR-26-011 overdue…", with its red **C$517k/yr** chip → **▸ Details** once |
+| 6 | "Contradictions…" | **Contradictions** → "Found by the AI": the 3rd card, "Website claims all gauges calibrated…" → **▸ Details** → click its calibration-register chip |
+| 7 | "Now the audit rehearsal…" | **Readiness** → click 9.3 → **Rehearse this clause with the auditor** → the major finding → close the drawer → **Draft management review minutes template** (under "Do next") → **Download as Word** |
+| 8 | "The coach does the honest math…" | **Coach**: the 111 / days left / 4.6 panel, then Teresa's "Start here" list |
 | 9 | "Audit-ready, faster…" | Last slide |
+
+About 360 words: roughly 2 minutes 20 seconds at a calm pace. Day counts change daily, so the voiceover says "more than a hundred days" and "about three months" rather than exact numbers.
 
 ## Likely judge questions
 
