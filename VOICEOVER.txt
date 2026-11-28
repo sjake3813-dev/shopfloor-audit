@@ -1,0 +1,17 @@
+Hi, I'm Jacob. This is ShopFloor Audit, built solo this weekend for K-Dub Hacks, as a case study for CODITECT.
+
+Avonbrook Precision Works is a forty-five person shop in Stratford, Ontario. It wants ISO nine thousand one, but it can't afford months of consultant time. Everything an auditor will ask for is already in a messy folder of two hundred files, some of them in French.
+
+ShopFloor Audit reads that folder on Avonbrook's own server. Private files are withheld before any AI sees them. Rules check every date. The AI reads the evidence clause by clause, every quote it returns is checked against the source, and the quality coordinator makes the final call.
+
+This is today's view. Avonbrook is thirty-six percent ready, ninety-three days from its Stage one audit. These red tags come from rules, not AI. Overdue gauges. A lapsed welding ticket.
+
+Contradictions. The website says every gauge is calibrated. The register says eight are overdue, and the CMM has never been calibrated at all.
+
+Now the audit rehearsal. The auditor asks about management review. I answer the way staff would: we held it in June. The AI checks the records. The meeting happened, but there are no minutes. That's a major finding, with the proof attached. And here are the draft minutes, written from Avonbrook's own records, ready to download as a Word file.
+
+The coach does the honest math. A hundred and eleven days of work, ninety-three days left, and the quality coordinator carries more than half of it. Each person gets their next three tasks, quickest wins first.
+
+And it doesn't stop at nine thousand one. Most of this evidence carries over to ISO fourteen thousand one, forty-five thousand one, and the automotive and aerospace standards.
+
+Audit-ready, faster. Every finding cited, every decision signed by a person. Thank you.
