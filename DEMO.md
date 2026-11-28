@@ -7,7 +7,7 @@ Set "Reviewing as" (top right) to Teresa Lindgren.
 *We held it on 25 June 2026 with Meg, Raj and Teresa* and press **Check my answer** once. The first answer takes about
 20 seconds; after that the same answer comes back instantly.
 
-The voiceover is `VOICEOVER.txt` (one paragraph per screen).
+The voiceover is `VOICEOVER.txt` (one paragraph per screen). Cards show only the headline; press **▸ Details** on a card to show its proof chips.
 
 | # | Voiceover starts with… | On screen |
 |---|---|---|
@@ -15,8 +15,8 @@ The voiceover is `VOICEOVER.txt` (one paragraph per screen).
 | 2 | "Avonbrook Precision Works is…" | Slide 3 (the messy data room), or scroll the **Evidence room** |
 | 3 | "ShopFloor Audit reads that folder…" | Slide 4 (how it works), or **Data control** with the withheld HR file |
 | 4 | "This is today's view…" | **Today**: the dial, then the red tags |
-| 5 | "Contradictions…" | **Contradictions**: the "all gauges calibrated" finding, click its calibration-register chip |
-| 6 | "Now the audit rehearsal…" | **Readiness** → 9.3 → rehearse → the major finding → **Draft it** → **Download as Word** |
+| 5 | "Contradictions…" | **Contradictions** → "Found by the AI": the 3rd card, "Website claims all gauges calibrated…" → **▸ Details** → click its calibration-register chip |
+| 6 | "Now the audit rehearsal…" | **Readiness** → click 9.3 → **Rehearse this clause with the auditor** → the major finding → close the drawer → **Draft management review minutes template** (under "Do next") → **Download as Word** |
 | 7 | "The coach does the honest math…" | **Coach**: the 111 / 93 / 4.6 panel, then Teresa's "Start here" list |
 | 8 | "And it doesn't stop at nine thousand one…" | **Beyond ISO 9001** |
 | 9 | "Audit-ready, faster…" | Last slide |
