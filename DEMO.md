@@ -1,60 +1,71 @@
-# ShopFloor Audit: video directions (Track B, 2–3 minutes)
+# ShopFloor Audit: video directions (Track B)
 
-What you need open:
+The video is you clicking through the app while you read `VOICEOVER.txt`. There are no slides. Each `[bracket]` line in the script tells you what to click next.
 
-- **The app:** https://shopfloor-audit.fly.dev. Press **Demo admin** on the sign-in page (no password).
-- **The deck:** the ShopFloor Audit presentation, for slides 1, 2, 4 and 9.
-- **The script:** `VOICEOVER.txt`. Each paragraph goes with one row of the table below.
+**App:** https://shopfloor-audit.fly.dev. Press **Demo admin** on the sign-in page (no password).
 
-## Before you record (10 minutes)
+## Before you record (5 minutes)
 
 1. **Browser.**
-   - Use one Chrome window, about 1440 × 900, at 100% zoom.
+   - Use Chrome at about 1440 × 900, at 100% zoom.
    - Close other tabs, and hide the bookmarks bar (Cmd+Shift+B).
-2. **Sign in.** Sign in with **Demo admin**. Set **Reviewing as** (top right) to **Teresa Lindgren**.
-3. **Theme.** Use light theme. The **◐ Theme** button is at the bottom of the left menu.
-4. **Warm up the rehearsal.**
-   - Open **Readiness**, click **9.3 Management review**, then **Rehearse this clause with the auditor**.
-   - Type: *We held it on 25 June 2026 with Meg, Raj and Teresa*.
-   - Press **Check my answer** and wait for the reply (about 20 seconds the first time).
-   - After this, the same answer comes back instantly while you record.
-5. **Fold the suppliers list.** If the list under **Suppliers** in the left menu is open, click the **▾** to fold it, so you can open it on camera.
-6. **Go to the start.** Open **Today** and scroll to the top.
-7. **Recorder.**
-   - Record the browser window only (QuickTime: File → New Screen Recording → pick the window), with your mic on.
-   - Or record the screen silently and read `VOICEOVER.txt` over it afterwards. That's easier to get right.
-8. **Rehearse.** Read the script once out loud. It's about 410 words, roughly 2 minutes 45 seconds at a calm pace.
+2. **Sign in.**
+   - Sign in with **Demo admin**.
+   - Set **Reviewing as** (top right) to **Teresa Lindgren**.
+   - Use the light theme. The **◐ Theme** button is at the bottom of the menu.
+3. **Fold the supplier list.** If the list under **Suppliers** is open, click the **▾** so you can open it on camera.
+4. **Go to the start.** Open **Today** and scroll to the very top.
+5. **Recorder.**
+   - Record the browser window with QuickTime: File → New Screen Recording → pick the window.
+   - Talking while clicking is fine. If it's easier, record the clicks silently first and read the script over them afterwards.
 
-## Shot by shot
+## Click order
 
-| # | Say (paragraph starts with…) | Do on screen | About |
+| # | Page | What to do | Say (starts with…) |
 |---|---|---|---|
-| 1 | "Hi, I'm Jacob…" | Deck, **slide 1** (cover) | 0:08 |
-| 2 | "Avonbrook Precision Works is…" | Deck, **slide 2** (Avonbrook's story). Optional: slide 3 (the data room) on "messy folder" | 0:20 |
-| 3 | "ShopFloor Audit reads that folder…" | Deck, **slide 4** (how it works) | 0:15 |
-| 4 | "This is today's view…" | App, **Today**: hover the **36 out of 100** gauge, then the **Days to Stage 1** gauge, then the **Money at risk · High** box (63% of yearly sales) | 0:25 |
-| 5 | "The review queue puts the worst first…" | **Review queue**: the first card, **Critical · Equipment not calibrated**. Point at the **Why it's critical:** line, press **▸ Details**, then hover **Approve** (don't click it) | 0:20 |
-| 6 | "Suppliers fold out right in the menu…" | Click the **▾** beside **Suppliers**, then click **Alumarel** in the list. Point at the first row: **Critical · Certificate expired**, its fix, and its proof chip | 0:18 |
-| 7 | "Now the audit rehearsal…" | **Readiness** → click **9.3** → **Rehearse this clause with the auditor** → **Check my answer**. Show the major finding, then close the drawer. Under "Do next", click **Draft management review minutes template**, then **Download as Word** | 0:30 |
-| 8 | "The coach does the honest math…" | **Coach**: the **days of work left / days to Stage 1 / days a week for Teresa** numbers, then Teresa's bar and the **Start here** list | 0:15 |
-| 9 | "Audit-ready, faster…" | Deck, **last slide** (slide 9) | 0:08 |
+| 1 | **Today** | Point at the **Money at risk · High** box | "Hi, I'm Jacob…" |
+| 2 | Today | Point at the **search bar** at the top | "The search bar finds…" |
+| 3 | Today | Point at the headline and **Stage 1 audit proposed for March 2027** | "Avonbrook isn't audit-ready yet…" |
+| 4 | Today | Back to the money box: **63% of yearly sales** | "And here's why the money matters…" |
+| 5 | Today | The **Audit readiness** gauge (36 out of 100) | "Audit readiness is thirty-six…" |
+| 6 | Today | Scroll slowly through **Days to Stage 1**, the three number tiles, **Priority 1**, **Time and money**, the tiles, then **Red tags** | "The Stage one audit is about ninety days away…" |
+| 7 | **Review queue** | Rest on the first **Critical** card's reason and its "Why it's critical" line. Hover **Approve** (don't click it) | "The review queue is for the owner…" |
+| 8 | **Inbox and scanner** | Point at the QR code | "This is the scanner…" |
+| 9 | **Suppliers ▾** | Click the arrow beside Suppliers to open the list | "Suppliers drop down…" |
+| 10 | **Alumarel** | Click the top supplier. Show the summary, then scroll its problems | "Each supplier gets a summary…" |
+| 11 | **Readiness** | Click **▾** to close the list, click **Readiness**, then scroll slowly to the bottom (blockers, clause list, live evidence) | "Readiness goes clause by clause…" |
+| 12 | **Coach** | The numbers at the top, then the bars per person | "The coach splits the work…" |
+| 13 | **Beyond ISO 9001** | Quick look, 3–4 seconds | "Beyond ISO nine thousand one…" |
+| 14 | **Contradictions** | Rest on the first few cards | "Contradictions are where…" |
+| 15 | **Welding and forming** | Drag to turn the 3D floor, then click a red station | "Welding and forming maps…" |
+| 16 | **Crosswalks** | Rest on the Alumarel mill certificate row | "Crosswalks show one record…" |
+| 17 | **Evidence room** | Scroll the list a little | "The evidence room holds…" |
+| 18 | **Data control** | Point at **Withheld from AI: 1** and **AI calls**, then hold | "And data control shows…" |
+
+## Length
+
+The full script is about 600 words, roughly 4 minutes at a calm pace. If the submission must be under 3 minutes, drop these lines (about 150 words) and keep everything else:
+
+- **Step 6:** "Time and money shows what certification costs…" and "Every tile opens its page."
+- **Step 7:** "The proof is one click away…"
+- **Step 10:** "Each one says why it matters, how to fix it, and links to the proof."
+- **Step 11:** "Then all twenty-eight requirements, each partly proven, missing, or in doubt."
+- **Step 12:** "Everyone gets their own next tasks, quickest wins first."
+- **Step 15:** "Click a station to see what's wrong, with the proof."
+- **Step 18:** "Every AI call is logged, file by file, and every decision is saved with a name."
 
 Tips:
 
-- **Mouse.** Move it slowly, and rest it on the thing you're talking about. Don't circle.
-- **Pace.** Keep clicks brisk, so the video stays under 3 minutes.
-- **Day counts.** These change every day, so the script says "about three months" and "about ninety days".
-- **"112 days of work".** This barely moves. If the screen shows 111 or 113, say what the screen says.
-- **Card order.** If someone approved cards on the live app, the first review-queue card may be different. Any **Critical** card works: read its reason, then its "Why it's critical" line.
+- **Mouse.** Move it slowly, and rest it on whatever you're talking about.
+- **Day counts.** These change daily, so the script says "about ninety days".
+- **Numbers.** If a number on screen differs from the script, say what the screen says.
+- **Card order.** If someone has approved cards on the live app, the first review-queue card may be different. Any **Critical** card works.
 
 ## After recording
 
 1. **Upload.** Upload to YouTube as **Unlisted**, titled *ShopFloor Audit – K-Dub Hacks 2026 (Track B)*.
-2. **Submit.** Paste the YouTube link into the README and the submission form.
-3. **Check the video.**
-   - It's under 3 minutes.
-   - The sound is clear.
-   - No password or personal email is shown on screen.
+2. **Submit.** Paste the link into the README and the submission form.
+3. **Check the video.** No password or personal email should be visible.
 
 ## After judging
 
