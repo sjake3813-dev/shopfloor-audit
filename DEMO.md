@@ -1,6 +1,6 @@
 # ShopFloor Audit: video directions (Track B)
 
-The video is you clicking through the app while you read `VOICEOVER.txt`. There are no slides. Each `[bracket]` line in the script tells you what to click next.
+The video is you clicking through the app over the voiceover. There are no slides. `VOICEOVER.txt` is the spoken words only, ready to paste into ElevenLabs. The click order is in the table below, with one paragraph of the script per row.
 
 **App:** https://shopfloor-audit.fly.dev. Press **Demo admin** on the sign-in page (no password).
 
