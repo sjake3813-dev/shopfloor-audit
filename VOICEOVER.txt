@@ -1,35 +1,23 @@
-Hi, I'm Jacob, and this is ShopFloor Audit. Right at the top, it tells Avonbrook their money at risk is high.
+Hi, I'm Jacob, and this is ShopFloor Audit. Right at the top, the money at risk for Avonbrook is high. The search bar finds any document, part or person across all two hundred files. Avonbrook isn't audit-ready yet: their Stage one audit is proposed for March twenty twenty-seven. The money at risk is sixty-three percent of their yearly sales, because Harrowgate, their biggest customer, has only approved them on conditions. Audit readiness is thirty-six out of a hundred, and eighty-five is ready. The audit is ninety-two days away, but there are a hundred and twelve days of work left. Priority one is the fix Harrowgate has been waiting on for a hundred and six days. Below that are time and money, every tool in the app, and the red tags, rechecked against today's date by rules, with no AI.
 
-The search bar finds any document, part or person across all two hundred files.
+The review queue is for the owner, with the worst problems and the most money first. Each one starts with its reason, then why it's rated critical. The owner can approve it, mark it as needing more information, which asks what's missing, or reject it, which asks why. Every decision is saved with a name and a time, and moves down to the decided list. Nothing counts until a person signs it.
 
-Avonbrook isn't audit-ready yet. Their Stage one audit is proposed for March twenty twenty-seven.
+This is the scanner. Point a phone at the code, photograph a certificate or an invoice, and it's read, filed and checked against the red tags.
 
-And here's why the money matters: it's sixty-three percent of their yearly sales. Harrowgate, their biggest customer, buys five hundred and seventeen thousand dollars a year, and has only approved Avonbrook on conditions.
+Suppliers drop down right in the menu. Alumarel's page sums up what they sell, the parts that use it, and what Avonbrook spends, then lists every problem with its fix. Click any proof and the real document opens, even the mill certificate in French.
 
-Audit readiness is thirty-six out of a hundred. Of twenty-eight requirements, none are fully proven, twenty-three are partly proven, and four have no proof at all. Eighty-five is ready.
+Readiness goes clause by clause. At the top is what blocks Stage one. Then all twenty-eight requirements, most only partly proven and four missing. And at the bottom, the live evidence: overdue gauges, a measuring machine that's never been calibrated, lapsed welder tickets, and suppliers that were never approved.
 
-The Stage one audit is about ninety days away, but there are a hundred and twelve days of work still open. The fix Harrowgate is waiting for is more than a hundred days late. Priority one tells Teresa, the quality coordinator, exactly what to do, and drafts the response for her. Time and money shows what certification costs, and an invoice that may have been paid twice. Every tile opens its page. And the red tags at the bottom are rechecked against today's date, by rules, with no AI.
+The coach splits the work between Avonbrook's employees. Teresa, the quality coordinator, carries fifty-four percent of it, so the audit date slips unless she hands some off. Meg, the president, and Raj in operations each get their own tasks, with a draft document ready for each one.
 
-The review queue is for the owner. Worst first, most money first. Every problem starts with its reason, like "equipment not calibrated", then why it's critical. The proof is one click away, and the owner approves, asks for more, or rejects. Nothing counts until a person signs it.
+Beyond ISO nine thousand one shows how much of this work counts again for the next standard.
 
-This is the scanner. Point a phone at the code, photograph a certificate or an invoice, and it's read on Avonbrook's own server, filed, and checked against the red tags.
+Contradictions are where the records disagree. Some are found by rules, with no AI, like an expired certificate still listed as valid. The rest are found by the AI, with every quote checked, and a person approves or rejects each one.
 
-Suppliers drop down right in the menu, each with its number of problems.
+Welding and forming maps fifteen stations from Avonbrook's equipment list, each lit by its open quality issues. Click a station to see its problems, like a robot welding cell that's been down since March, or a powder-coat oven running on an overdue sensor, each with the proof.
 
-Each supplier gets a summary: what they sell Avonbrook, which parts use it, and what Avonbrook spends with them. Then every problem, starting with the reason: certificate expired, origin papers disagree, wrong environmental numbers. Each one says why it matters, how to fix it, and links to the proof.
+Crosswalks show one record doing many jobs. Each part links to its customs code, its CUSMA content, the EU passport and ISO nine thousand one. Each link says whether rules checked it or the AI suggested it, and how confident it is. Prove something once, and it counts everywhere.
 
-Readiness goes clause by clause. At the top is what blocks Stage one: an unapproved quality manual, and a management review with no minutes. Then all twenty-eight requirements, each partly proven, missing, or in doubt. And at the bottom, the live evidence: gauges hundreds of days overdue, a measuring machine that's never been calibrated, lapsed welder tickets, and suppliers bought from without approval.
+The evidence room holds all two hundred files. Each one has the ID that findings cite, whether it's current, a draft or out of date, and whether the AI is allowed to read it.
 
-The coach splits the work between Avonbrook's employees. Teresa carries more than half of it, four and a half days a week, so the audit date slips unless she hands some off. Everyone gets their own next tasks, quickest wins first.
-
-Beyond ISO nine thousand one: most of this work counts again for environmental and safety standards, and all of it for automotive and aerospace.
-
-Contradictions are where the records disagree with each other, or with the website. The website says every gauge is calibrated. The register says seven are overdue.
-
-Welding and forming maps fifteen stations from Avonbrook's equipment list, each lit by its open quality issues. Click a station to see what's wrong, with the proof.
-
-Crosswalks show one record doing many jobs. A single mill certificate proves where the metal came from, fills the EU passport, and counts for ISO.
-
-The evidence room holds all two hundred files, each with the ID every finding cites.
-
-And data control shows what the AI may read, and everything it did. The HR file is held back. Every AI call is logged, file by file, and every decision is saved with a name. Avonbrook stays in control of its own data. Thank you.
+And data control shows what the AI may read, and everything it did. The HR file is held back. Every AI call is logged, every outside agent call, and every decision, with a name and a time. Avonbrook stays in control of its own data. Thank you.

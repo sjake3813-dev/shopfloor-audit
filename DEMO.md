@@ -1,6 +1,6 @@
 # ShopFloor Audit: video directions (Track B)
 
-The video is you clicking through the app over the voiceover. There are no slides. `VOICEOVER.txt` is the spoken words only, ready to paste into ElevenLabs. The click order is in the table below, with one paragraph of the script per row.
+The video is you clicking through the app over the voiceover. There are no slides. `VOICEOVER.txt` is the spoken words only, ready to paste into ElevenLabs. It's timed to the screen recording of 29 November 2026 (4 minutes 17 seconds), with one paragraph per page. The table below is the click order that recording follows.
 
 **App:** https://shopfloor-audit.fly.dev. Press **Demo admin** on the sign-in page (no password).
 
